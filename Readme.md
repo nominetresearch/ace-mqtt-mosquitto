@@ -2,7 +2,9 @@
 > **This repository is archived and no longer maintained.**
 > It is a research demo of an early IETF ACE MQTT-TLS draft. It predates
 > RFC 9431 and does not conform to it. Security issues have been reported in
-> the `ace_auth_plug` Mosquitto plugin, including in its default
+> the `ace_auth_plug` Mosquitto plugin (including by 
+中国科学技术大学，王炯涵 - Wang Jionghan, University of Science and
+Technology of China). These include issues with its default
 > configuration, and they will not be fixed. Do not deploy this code or reuse
 > it in other implementations. See RFC 9431 for the current specification.
 
